@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nile Dental Studio — Book an appointment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top"><span class="mark">N</span> Nile Dental Studio</a>
+  <nav><a href="#about">About</a><a href="#booking">Book</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="tag">Zamalek · Cairo</p>
+      <h1>Dentistry without the waiting room dread.</h1>
+      <p class="sub">Same-week appointments, clear prices, and a chair you can actually relax in.</p>
+      <div class="pills">
+        <span>Open Sat–Thu</span><span>10:00–20:00</span><span>English &amp; Arabic</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h2>Book in 30 seconds</h2>
+      <p class="muted">Pick a day and a slot. You will see the summary before anything is saved.</p>
+      <a class="cta" href="#booking">Choose a time</a>
+    </div>
+  </section>
+
+  <section id="about" class="strip">
+    <article><h3>Cleanings &amp; fillings</h3><p>From 400 EGP, no surprises added at the desk.</p></article>
+    <article><h3>Whitening</h3><p>One visit, 60 minutes, aftercare included.</p></article>
+    <article><h3>Kids</h3><p>Short appointments, patient staff, sticker at the end.</p></article>
+  </section>
+
+  <section id="booking" class="booking">
+    <div class="booking-form">
+      <h2>Book an appointment</h2>
+      <form id="form" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" inputmode="tel" placeholder="01012345678" required>
+        </div>
+        <div class="field">
+          <label for="date">Day</label>
+          <input id="date" name="date" type="date" required>
+        </div>
+        <div class="field">
+          <label for="service">Service</label>
+          <select id="service" name="service">
+            <option>Check-up &amp; cleaning</option>
+            <option>Filling</option>
+            <option>Whitening</option>
+            <option>Kids appointment</option>
+          </select>
+        </div>
+        <fieldset class="slots">
+          <legend>Available times</legend>
+          <div id="slot-list" class="slot-grid"></div>
+        </fieldset>
+        <button class="cta wide" type="submit">Confirm booking</button>
+        <p class="form-status" id="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <aside class="summary">
+      <h2>Your booking</h2>
+      <dl id="summary">
+        <div><dt>Name</dt><dd id="s-name">—</dd></div>
+        <div><dt>Phone</dt><dd id="s-phone">—</dd></div>
+        <div><dt>Day</dt><dd id="s-date">—</dd></div>
+        <div><dt>Time</dt><dd id="s-time">—</dd></div>
+        <div><dt>Service</dt><dd id="s-service">—</dd></div>
+      </dl>
+      <p class="muted small">Nothing is sent anywhere in this demo. Bookings are kept in your browser.</p>
+      <h3 class="saved-title">Booked today</h3>
+      <ul id="saved" class="saved"></ul>
+    </aside>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Find us</h2>
+    <p>26 Brazil Street, Zamalek, Cairo<br>+20 2 2735 0000</p>
+  </section>
+</main>
+
+<footer><p>Nile Dental Studio — portfolio concept page.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
