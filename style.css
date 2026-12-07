@@ -1,0 +1,52 @@
+:root{--ink:#0f1c2e;--muted:#5a6b82;--line:#e2e8f0;--bg:#f7fafc;--brand:#0e7490;--brand-soft:#e0f2f7}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+h1,h2,h3{margin:0 0 .5rem;line-height:1.2}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,4vw,3rem);background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;text-decoration:none;color:var(--ink)}
+.mark{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--brand);color:#fff;font-size:1rem}
+.topbar nav{display:flex;gap:1.2rem}
+.topbar nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.topbar nav a:hover{color:var(--brand)}
+.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(1rem,4vw,3rem);padding:clamp(2rem,6vw,4.5rem) clamp(1rem,4vw,3rem);align-items:center}
+.tag{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;color:var(--brand);margin:0 0 .8rem}
+.hero h1{font-size:clamp(2rem,4.4vw,3.1rem);letter-spacing:-.02em}
+.sub{color:var(--muted);max-width:46ch;font-size:1.05rem}
+.pills{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.4rem}
+.pills span{background:var(--brand-soft);color:#0b5566;border-radius:999px;padding:.35rem .8rem;font-size:.82rem}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.6rem;box-shadow:0 24px 50px -40px rgba(15,28,46,.7)}
+.muted{color:var(--muted)}
+.small{font-size:.82rem}
+.cta{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;border:none;border-radius:10px;padding:.7rem 1.2rem;font:inherit;cursor:pointer}
+.cta:hover{background:#0b5c72}
+.cta.wide{width:100%;margin-top:.4rem}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;padding:0 clamp(1rem,4vw,3rem) clamp(2rem,5vw,3rem)}
+.strip article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem}
+.strip p{margin:0;color:var(--muted);font-size:.92rem}
+.booking{display:grid;grid-template-columns:1.15fr .85fr;gap:1.2rem;padding:clamp(1.5rem,4vw,3rem) clamp(1rem,4vw,3rem)}
+.booking-form,.summary{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.4rem}
+form{display:grid;gap:.9rem;margin-top:.8rem}
+.field{display:grid;gap:.3rem}
+label,legend{font-size:.82rem;color:var(--muted)}
+input,select{font:inherit;padding:.65rem .75rem;border:1px solid var(--line);border-radius:10px;background:#fff}
+input:focus,select:focus{outline:2px solid var(--brand);outline-offset:1px}
+.slots{border:1px solid var(--line);border-radius:12px;padding:.8rem}
+.slot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:.45rem;margin-top:.4rem}
+.slot{background:#fff;border:1px solid var(--line);border-radius:9px;padding:.5rem .2rem;font:inherit;font-size:.88rem;cursor:pointer}
+.slot:hover{border-color:var(--brand)}
+.slot.selected{background:var(--brand);color:#fff;border-color:var(--brand)}
+.slot.taken{background:#f1f5f9;color:#94a3b8;text-decoration:line-through;cursor:not-allowed}
+.form-status{min-height:1.2em;font-size:.88rem;margin:0}
+.form-status.ok{color:#0f766e}
+.form-status.error{color:#b91c1c}
+dl{margin:0;display:grid;gap:.5rem}
+dl div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed var(--line);padding-bottom:.45rem}
+dt{color:var(--muted);font-size:.85rem}
+dd{margin:0;font-weight:600;font-size:.92rem;text-align:right}
+.saved-title{margin-top:1.4rem;font-size:.95rem}
+.saved{list-style:none;padding:0;margin:.4rem 0 0;display:grid;gap:.4rem}
+.saved li{background:var(--brand-soft);border-radius:9px;padding:.5rem .7rem;font-size:.85rem}
+.contact{padding:clamp(1.5rem,4vw,3rem) clamp(1rem,4vw,3rem);border-top:1px solid var(--line)}
+.contact p{color:var(--muted);margin:0}
+footer{padding:1.5rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+@media (max-width:860px){.hero,.booking{grid-template-columns:1fr}.topbar nav{display:none}}
